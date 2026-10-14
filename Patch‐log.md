@@ -1,0 +1,27 @@
+# Patch log
+
+## 0.2.87 — October 14, 2026
+
+- Set English as the first-run interface language; keep a previously saved German selection.
+- Expanded first-run language regression coverage and completed all 32 test files.
+- Published the portable Windows build, complete source archive, and a short app preview.
+
+[Download 0.2.87](https://github.com/LvisXVI/own-modbot/releases/tag/v0.2.87)
+
+## 0.2.86 — October 14, 2026
+
+- Fixed the mod creator workspace grid and independent scrolling across UI 2, UI 3, and UI 4.
+- Kept the creator header and context banner aligned across both columns, with a stacked scroll layout for narrow windows.
+- Added desktop and narrow-window regression coverage; all 32 test files passed.
+
+## 0.2.85 — October 14, 2026
+
+- Changed Translucent surfaces to avoid backdrop blur and retain readable tinted surfaces.
+- Added a persistent motion switch for the animated Minecraft backgrounds across all four interfaces.
+- Verified the complete 31-file test suite and built the portable Windows app.
+
+## 0.2.82 — October 14, 2026
+
+- Kept the AI suggestion picker usable when no mods are selected and allowed it to reopen afterward.
+- Replaced the native checkbox in the classic Modrinth search with a theme-aware, keyboard-focusable control.
+- Verified the Windows desktop build, picker scrolling, classic search, and unchanged existing pack selection.

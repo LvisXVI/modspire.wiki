@@ -24,7 +24,7 @@ Optional routes include ChatGPT sign-in, OpenAI or Claude API credentials, local
 - [Interfaces and designs](https://github.com/LvisXVI/own-modbot/blob/main/docs/wiki/interfaces-and-designs.md)
 - [AI privacy](https://github.com/LvisXVI/own-modbot/blob/main/docs/wiki/ai-privacy.md)
 - [Troubleshooting and development](https://github.com/LvisXVI/own-modbot/blob/main/docs/wiki/troubleshooting-development.md)
-- [Patch log](https://github.com/LvisXVI/own-modbot/wiki/Patch-log)
+- [Patch log](https://github.com/LvisXVI/own-modbot/wiki/Patch%E2%80%90log)
 
 ## Project status and licensing
 

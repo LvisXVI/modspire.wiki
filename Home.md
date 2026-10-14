@@ -2,7 +2,7 @@
 
 Modspire is a Windows desktop studio for planning Minecraft Java modpacks. Describe a world or name a mod in chat, search the Modrinth catalog, compare candidates, and organize each pack project in one place.
 
-> 🎬 **See the app in action:** [Watch the 23-second Modspire tour](https://github.com/LvisXVI/modspire/blob/main/docs/media/modspire-promo-v0.2.88.mp4) · [Download the latest release](https://github.com/LvisXVI/modspire/releases/latest)
+> 🎬 **See the app in action:** [▶️ Watch the 23-second Modspire tour](https://lvisxvi.github.io/modspire/) · [⬇️ Download the latest release](https://github.com/LvisXVI/modspire/releases/latest)
 
 ## ✨ Explore Modspire
 

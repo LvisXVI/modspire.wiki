@@ -5,10 +5,10 @@ A short record of notable app and documentation updates. See [GitHub Releases](h
 ## 🎬 Promo and documentation refresh — October 14, 2026
 
 - Re-edited the app tour around real Modspire screens, with a tighter 23-second cut and readable feature captions.
-- Added the playable preview and its poster to the repository README and release download.
+- Added a hosted browser player, a clickable README poster, and the refreshed video/source archive to the release.
 - Reworked the project wiki with clearer navigation, refreshed feature guides, and consistent visual styling.
 
-[▶️ Watch the Modspire app tour](https://github.com/LvisXVI/modspire/blob/main/docs/media/modspire-promo-v0.2.88.mp4)
+[▶️ Watch the Modspire app tour](https://lvisxvi.github.io/modspire/) · [⬇️ Download the MP4](https://github.com/LvisXVI/modspire/releases/download/v0.2.88/Modspire-Promo-v0.2.88-Updated.mp4)
 
 ## 🚀 0.2.88 — October 14, 2026
 

@@ -1,12 +1,21 @@
 # Patch log
 
+## 0.2.88 — October 14, 2026
+
+- Rebranded the Windows app and repository as **Modspire**, with a new app icon and updated project metadata.
+- Refreshed the README with real app screens, polished feature artwork, and rounded screenshots.
+- Added a short promotional cut made from the real app recording, plus the full preview video.
+- Passed the full suite of 32 test files and built the portable Windows app.
+
+[Download Modspire 0.2.88](https://github.com/LvisXVI/modspire/releases/tag/v0.2.88)
+
 ## 0.2.87 — October 14, 2026
 
 - Set English as the first-run interface language; keep a previously saved German selection.
 - Expanded first-run language regression coverage and completed all 32 test files.
 - Published the portable Windows build, complete source archive, and a short app preview.
 
-[Download 0.2.87](https://github.com/LvisXVI/own-modbot/releases/tag/v0.2.87)
+[Download 0.2.87](https://github.com/LvisXVI/modspire/releases/tag/v0.2.87)
 
 ## 0.2.86 — October 14, 2026
 

@@ -1,31 +1,35 @@
-# Modspire
+# 🌌 Modspire
 
-Modspire is a Windows desktop studio for planning Minecraft Java modpacks. Describe a theme in the chat, search the Modrinth catalog, review suggestions, and build a pack from the mods you choose.
+Modspire is a Windows desktop studio for planning Minecraft Java modpacks. Describe a world or name a mod in chat, search the Modrinth catalog, compare candidates, and organize each pack project in one place.
 
-**Current release:** [0.2.88](https://github.com/LvisXVI/modspire/releases/tag/v0.2.88) — portable app, complete source archive, short promo, and real app preview.
+> 🎬 **See the app in action:** [Watch the 23-second Modspire tour](https://github.com/LvisXVI/modspire/blob/main/docs/media/modspire-promo-v0.2.88.mp4) · [Download the latest release](https://github.com/LvisXVI/modspire/releases/latest)
 
-## What you can do
+## ✨ Explore Modspire
 
-- Keep multiple local pack projects, each with its own Minecraft version, modloader, mod selection, and chat history.
-- Search Modrinth without an API key; optionally configure CurseForge with your own approved API key.
-- Ask the assistant for themed suggestions, refine them, and add or remove candidates directly from their cards.
-- Import Modrinth share links/codes and .mrpack files.
-- Review compatibility and dependencies, export projects, and use the local browser edition while the desktop app is running.
-- Switch among four interface layouts and multiple Minecraft-inspired designs.
+- 🗂️ **Pack projects** — keep separate Minecraft versions, loaders, mod selections, and chat histories.
+- 🤖 **Pack Assistant** — turn a theme or exact mod request into catalog suggestions and continue refining in chat.
+- 🔎 **Mod search** — search Modrinth without an AI key; optionally configure CurseForge with your own approved API key.
+- 🧩 **Pack management** — import Modrinth share links or `.mrpack` files, review dependencies, and export projects.
+- 🧪 **Pack Lab** — inspect compatibility notes, mod roles, snapshots, crash-log notes, and project diagnostics.
+- 🛠️ **Mod Creator** — develop a mod idea into a specification and starter-code outline.
+- 🎨 **Four interfaces** — switch layouts, color themes, and Minecraft-inspired backgrounds.
+- 🌐 **Local web view** — open the same workspace in a browser while the desktop app is running.
 
-## AI providers
+## 🧭 Guides
 
-Optional routes include ChatGPT sign-in, OpenAI or Claude API credentials, local Ollama/Bionic models, and compatible OmniRoute endpoints. The app searches the catalog itself so providers do not need model-specific Modrinth tools. Local-model compatibility varies; see the [test disclaimer](https://github.com/LvisXVI/modspire/blob/main/PUBLIC-TEST-DISCLAIMER.md).
+- [🚀 Getting started](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/getting-started.md)
+- [🔎 Mod search and pack selection](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/mod-search.md)
+- [🎨 Interfaces and designs](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/interfaces-and-designs.md)
+- [🧠 AI, privacy, and limitations](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/ai-privacy.md)
+- [🧰 Troubleshooting and development](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/troubleshooting-development.md)
+- [📝 Patch log](https://github.com/LvisXVI/modspire/wiki/Patch%E2%80%90log)
 
-## Documentation
+## 🧠 AI options
 
-- [Getting started](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/getting-started.md)
-- [Mod search](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/mod-search.md)
-- [Interfaces and designs](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/interfaces-and-designs.md)
-- [AI privacy](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/ai-privacy.md)
-- [Troubleshooting and development](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/troubleshooting-development.md)
-- [Patch log](https://github.com/LvisXVI/modspire/wiki/Patch%E2%80%90log)
+Available routes include ChatGPT account access, OpenAI or Anthropic API credentials, local Ollama/Bionic models, and compatible OmniRoute endpoints. Modspire performs catalog lookup itself, so the AI provider does not need a Modrinth tool. Model support and provider quotas vary.
 
-## Project status and licensing
+⚠️ The app has not been tested with every local model or cloud agent. Review recommendations and test the finished pack in Minecraft. Read the [community test disclaimer](https://github.com/LvisXVI/modspire/blob/main/PUBLIC-TEST-DISCLAIMER.md).
 
-This is an independent test project and is not affiliated with Mojang/Microsoft, Modrinth, CurseForge, or OpenAI. It is source-available under multiple licenses; the bundled Sign in with ChatGPT DevKit has separate noncommercial terms. Read [LICENSE](https://github.com/LvisXVI/modspire/blob/main/LICENSE), [third-party notices](https://github.com/LvisXVI/modspire/blob/main/THIRD-PARTY-NOTICES.md), and the [full test disclaimer](https://github.com/LvisXVI/modspire/blob/main/PUBLIC-TEST-DISCLAIMER.md). The app does not yet install mod files or launch Minecraft into a test world.
+## ⚖️ Project status
+
+Modspire is an independent community test project and is not affiliated with Mojang/Microsoft, Modrinth, CurseForge, or OpenAI. Original app files are MIT licensed, while the bundled Sign in with ChatGPT DevKit has separate noncommercial terms. See [licensing and third-party notices](https://github.com/LvisXVI/modspire/blob/main/THIRD-PARTY-NOTICES.md). The app organizes pack plans; it does not install every mod or verify that Minecraft launches.

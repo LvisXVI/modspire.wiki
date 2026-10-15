@@ -1,46 +1,105 @@
 # 📝 Modspire patch log
 
-A short record of notable app and documentation updates. See [GitHub Releases](https://github.com/LvisXVI/modspire/releases) for downloads and full release notes.
+This is the project’s retrospective feature history, from the first locally archived build through Modspire 0.2.91. It combines surviving local build records, public GitHub release notes, the current source, and the project guides.
 
-## 🎬 Promo and documentation refresh — October 14, 2026
+## Reading the history
 
-- Re-edited the app tour around real Modspire screens, with a tighter 23-second cut and readable feature captions.
-- Added a hosted browser player, a clickable README poster, and the refreshed video/source archive to the release.
-- Reworked the project wiki with clearer navigation, refreshed feature guides, and consistent visual styling.
+- Local Windows build artifacts begin at **0.1.0**, followed by the **0.2.x** development line. The local archive contains many intervening builds.
+- The oldest release currently preserved in the public GitHub Releases history is **0.2.86**. The repository’s source history begins with the 0.2.87 source snapshot.
+- The early local builds did not keep a change note for every build. To avoid guessing which exact version first added a feature, the 0.2.1–0.2.85 period is recorded as accumulated product scope. Exact notes are provided where release records survive.
+- This log covers features through **0.2.91**. It does not guarantee compatibility with every mod, Minecraft version, AI model, or provider.
 
-[▶️ Watch the Modspire app tour](https://lvisxvi.github.io/modspire/) · [⬇️ Download the MP4](https://github.com/LvisXVI/modspire/releases/download/v0.2.88/Modspire-Promo-v0.2.88-Updated.mp4)
+## First builds — 0.1.0 to 0.2.0
 
-## 🚀 0.2.88 — October 14, 2026
+The first archived Windows builds established the project as a desktop workspace for planning Minecraft Java modpacks. The app then moved into its 0.2.x line and went through many local development builds before the available public release history. The early per-build notes were not preserved, so later capabilities are grouped below rather than attributed to an unsupported exact version.
 
-- Rebranded the Windows app and repository as **Modspire**, with a new app icon and updated project metadata.
-- Refreshed the README with real app screens, polished feature artwork, and rounded screenshots.
-- Added a short promotional cut made from the real app recording, plus the full preview video.
-- Passed the full suite of 32 test files and built the portable Windows app.
+## Accumulated development — 0.2.1 to 0.2.85
 
-[⬇️ Download Modspire 0.2.88](https://github.com/LvisXVI/modspire/releases/tag/v0.2.88)
+By the end of this development period, the studio included the following workflows:
 
-## 🧭 0.2.87 — October 14, 2026
+- **Pack projects:** create and switch between separate projects, each with its own Minecraft version, loader, mod selection, and chat history; save and export project data locally.
+- **Pack Assistant:** describe a play style, theme, or exact mod request; receive suggestions using the active project and selected mods as context; continue through chat and suggested-reply buttons.
+- **Modrinth catalog:** search without an AI connection; filter by game version, loader, category, environment, topic, and popularity; inspect project details and add or remove candidates.
+- **AI-assisted suggestions:** ask for themed recommendations, alternatives, compatible pack foundations, or more directions; account for the current setup and selected mods, avoid duplicates, and sort candidates by relevance or popularity.
+- **Pack imports and dependencies:** import supported Modrinth share codes, public pack links, and `.mrpack` manifests into an editable project; review dependencies and compatibility notes; export project selections.
+- **Optional CurseForge source:** search CurseForge with the user’s own approved API key; fall back to Modrinth when no key is configured.
+- **Pack Lab and crash analysis:** inspect mod roles and category balance, review compatibility signals and snapshots, and analyze crash/error logs for likely conflicts.
+- **Optional AI routes:** use connected ChatGPT account access where available, or configure supported API providers, local Ollama/Bionic runtimes, and compatible OmniRoute endpoints. Catalog search and pack organization do not require AI.
+- **AI Mod Creator:** turn an idea into a structured specification and starter-code outline, with a visual item concept preview in supported flows. It is a planning aid, not a compiled or installed Minecraft mod.
+- **Appearance studio:** choose among four distinct UI layouts, visual themes, glass/opacity treatments, and Minecraft-inspired backgrounds; save the selected appearance on this device.
+- **Local web view:** open the same project workspace in a browser through the desktop app’s loopback service.
 
-- Set English as the first-run interface language; keep a previously saved German selection.
-- Expanded first-run language regression coverage and completed all 32 test files.
-- Published the portable Windows build, complete source archive, and a short app preview.
+These accumulated capabilities are documented in the 0.2.86 release record; the surviving history does not establish the exact first build for each one.
 
-[⬇️ Download 0.2.87](https://github.com/LvisXVI/modspire/releases/tag/v0.2.87)
+## 🚀 0.2.86 — first preserved public release
 
-## 🛠️ 0.2.86 — October 14, 2026
+The first preserved public release described the accumulated feature set: Pack Lab diagnostics, four selectable layouts, custom themes and animated Minecraft backgrounds, AI-assisted planning, Modrinth catalog search and pack import, optional CurseForge search, crash-log analysis, the local browser view, and the experimental Mod Creator blueprint.
+
+The release notes listed ChatGPT account access, Ollama, OpenAI API, and OmniRoute routes. Availability and upstream limits depend on the user’s account, provider, model, and local configuration.
+
+## 🧭 0.2.87 — source snapshot and English-first setup
+
+- Published the complete app source, assets, tests, documentation, and project guides in the repository.
+- New installations start in English while an explicitly saved language choice remains in effect.
+- Included the portable Windows build and a short preview video.
+
+## 🌌 0.2.88 — Modspire rebrand
+
+- Renamed Modpack-Werkstatt to **Modspire** across the app and project materials, and renamed the GitHub repository.
+- Added a new app icon, real-app screenshots, refreshed README artwork, and a short promotional cut made from real app footage.
+- Published the app tour and updated source archive while preserving the existing Windows app-data location and project export format.
+
+## 🛠️ 0.2.89 — desktop workflow polish
+
+- Refined spacing, typography, focus feedback, hover states, scrollbars, chat surfaces, and Pack Lab meters across all four UI modes.
+- Added `Ctrl+K` and `/` shortcuts for Modrinth search and an inline clear control.
+- Included the shared visual refinements in the local web view and portable build.
+
+## 🎨 0.2.90 — theme contrast and readability
+
+- Corrected overview-card and Pack Assistant recommendation contrast across themes and layouts.
+- Updated UI 3 Pack Lab labels, values, fields, notes, and telemetry for its dark palette.
+- Removed a startup label that overlapped the desktop toolbar and added browser regression checks for contrast.
+
+## 🔄 0.2.91 — portable updater and motion
+
+- Added an in-app updater for the portable Windows build. It checks GitHub Releases, streams download progress, verifies the downloaded asset’s SHA-256 digest, keeps a rollback copy, and restarts into the update.
+- Added an animated startup sequence and refined desktop section, chat, and control transitions.
+- Refined the GitHub Pages hero, interactive demo, icon sizing, and landing-page hierarchy.
+
+## 🧾 Earlier wiki patch notes
+
+### 0.2.86
 
 - Fixed the Mod Creator workspace grid and independent scrolling across UI 2, UI 3, and UI 4.
-- Kept the creator header and context banner aligned across both columns, with a stacked layout for narrow windows.
-- Added desktop and narrow-window regression coverage; all 32 test files passed.
+- Kept its header and context banner aligned across both columns, with a stacked layout for narrow windows.
+- Added desktop and narrow-window regression checks.
 
-## 🌫️ 0.2.85 — October 14, 2026
+### 0.2.85
 
-- Updated Translucent surfaces to use readable tinted blur.
-- Added a persistent motion switch for animated Minecraft backgrounds across all four interfaces.
-- Verified the complete 31-file test suite and built the portable Windows app.
+- Changed Translucent surfaces to use readable tinted blur.
+- Added a motion switch for animated Minecraft backgrounds across all four interfaces.
 
-## 🧩 0.2.82 — October 14, 2026
+### 0.2.82
 
 - Kept the AI suggestion picker usable when no mods are selected and allowed it to reopen afterward.
 - Replaced the native checkbox in classic Modrinth search with a theme-aware, keyboard-focusable control.
-- Verified the Windows desktop build, picker scrolling, classic search, and existing pack selection.
+- Checked picker scrolling, classic search, and pack selection in the Windows desktop build.
+
+## 🎬 Documentation and preview refresh — October 14, 2026
+
+- Re-edited the app tour around real Modspire screens, with a tighter 23-second cut and readable feature captions.
+- Added a hosted browser player, a clickable README poster, and refreshed video/source archive links.
+- Reworked the project guides with clearer navigation and updated feature coverage.
+
+[▶️ Watch the Modspire app tour](https://lvisxvi.github.io/modspire/) · [⬇️ Download the MP4](https://github.com/LvisXVI/modspire/releases/download/v0.2.88/Modspire-Promo-v0.2.88-Updated.mp4)
+
+## Current scope and limits
+
+Modspire plans packs, searches catalog metadata, and organizes selections. It does not download every mod automatically, install Minecraft loaders, or prove that a project launches successfully in Minecraft. CurseForge requires the user’s own API key. AI availability, privacy, cost, model capabilities, and compatibility depend on the connected account, provider, and local runtime; not every local model or agent has been tested. See the [AI, privacy, and limits guide](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/ai-privacy.md), [getting started](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/getting-started.md), and [community test disclaimer](https://github.com/LvisXVI/modspire/blob/main/PUBLIC-TEST-DISCLAIMER.md).
+
+## Sources
+
+- [Public GitHub releases](https://github.com/LvisXVI/modspire/releases)
+- [Source changelog](https://github.com/LvisXVI/modspire/blob/main/CHANGELOG.md)
+- [Project README and current feature list](https://github.com/LvisXVI/modspire/blob/main/README.md)

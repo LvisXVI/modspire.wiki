@@ -1,13 +1,13 @@
 # 📝 Modspire patch log
 
-This is the project’s retrospective feature history, from the first locally archived build through Modspire 0.2.94. It combines surviving local build records, public GitHub release notes, the current source, and the project guides.
+This is the project’s retrospective feature history, from the first locally archived build through Modspire 0.2.95. It combines surviving local build records, public GitHub release notes, the current source, and the project guides.
 
 ## Reading the history
 
 - Local Windows build artifacts begin at **0.1.0**, followed by the **0.2.x** development line. The local archive contains many intervening builds.
 - The oldest release currently preserved in the public GitHub Releases history is **0.2.86**. The repository’s source history begins with the 0.2.87 source snapshot.
 - The early local builds did not keep a change note for every build. To avoid guessing which exact version first added a feature, the 0.2.1–0.2.85 period is recorded as accumulated product scope. Exact notes are provided where release records survive.
-- This log covers features through **0.2.94**. It does not guarantee compatibility with every mod, Minecraft version, AI model, or provider.
+- This log covers features through **0.2.95**. It does not guarantee compatibility with every mod, Minecraft version, AI model, or provider.
 
 ## First builds — 0.1.0 to 0.2.0
 
@@ -112,7 +112,16 @@ The release notes listed ChatGPT account access, Ollama, OpenAI API, and OmniRou
 
 [▶️ Watch the Modspire app tour](https://lvisxvi.github.io/modspire/) · [⬇️ Download the MP4](https://github.com/LvisXVI/modspire/releases/download/v0.2.88/Modspire-Promo-v0.2.88-Updated.mp4)
 
-## Current scope and limits at 0.2.94
+## 0.2.95 — Four UI refinements
+
+- Refined the four selectable desktop layouts while preserving the existing workflows.
+- Matched UI 4 surfaces and accents to the selected world theme; glass remains blurred and readable.
+- Improved Modern UI assistant suggestions and corrected pale, low-contrast legacy controls in UI 4.
+- Verified all 40 test files and built the Windows x64 portable app.
+
+[Download Modspire 0.2.95](https://github.com/LvisXVI/modspire/releases/tag/v0.2.95) · [Source and changelog](https://github.com/LvisXVI/modspire/blob/main/CHANGELOG.md)
+
+## Current scope and limits at 0.2.95
 
 Modspire plans packs, searches catalog metadata, and organizes selections. It does not download every mod automatically, install Minecraft loaders, or prove that a project launches successfully in Minecraft. CurseForge requires the user’s own API key. AI availability, privacy, cost, model capabilities, and compatibility depend on the connected account, provider, and local runtime; not every local model or agent has been tested. See the [AI, privacy, and limits guide](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/ai-privacy.md), [getting started](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/getting-started.md), and [community test disclaimer](https://github.com/LvisXVI/modspire/blob/main/PUBLIC-TEST-DISCLAIMER.md).
 

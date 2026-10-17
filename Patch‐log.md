@@ -1,13 +1,13 @@
 # 📝 Modspire patch log
 
-This is the project’s retrospective feature history, from the first locally archived build through Modspire 0.2.91. It combines surviving local build records, public GitHub release notes, the current source, and the project guides.
+This is the project’s retrospective feature history, from the first locally archived build through Modspire 0.2.94. It combines surviving local build records, public GitHub release notes, the current source, and the project guides.
 
 ## Reading the history
 
 - Local Windows build artifacts begin at **0.1.0**, followed by the **0.2.x** development line. The local archive contains many intervening builds.
 - The oldest release currently preserved in the public GitHub Releases history is **0.2.86**. The repository’s source history begins with the 0.2.87 source snapshot.
 - The early local builds did not keep a change note for every build. To avoid guessing which exact version first added a feature, the 0.2.1–0.2.85 period is recorded as accumulated product scope. Exact notes are provided where release records survive.
-- This log covers features through **0.2.91**. It does not guarantee compatibility with every mod, Minecraft version, AI model, or provider.
+- This log covers features through **0.2.94**. It does not guarantee compatibility with every mod, Minecraft version, AI model, or provider.
 
 ## First builds — 0.1.0 to 0.2.0
 
@@ -67,6 +67,24 @@ The release notes listed ChatGPT account access, Ollama, OpenAI API, and OmniRou
 - Added an animated startup sequence and refined desktop section, chat, and control transitions.
 - Refined the GitHub Pages hero, interactive demo, icon sizing, and landing-page hierarchy.
 
+## 📈 0.2.92 — favorites and crash causes
+
+- Added weekly Modrinth favorites from locally stored snapshots, with an all-time fallback until a week of history is available.
+- Expanded crash analysis with plain-language causes, log evidence, cautious mod attribution, and practical next checks.
+- Reduced diagnostics refresh work by reading only the recent log entries needed by the display.
+
+## 🗂️ 0.2.93 — scannable Modrinth catalog
+
+- Added a persistent compact list/cards switch for catalog results while retaining descriptions, compatibility, download counts, and add/remove actions.
+- Added visible sorting by relevance, downloads, followers, newest, and recently updated; preserved the metadata needed for each order.
+- Kept filters, gallery previews, detail view, paging, and pack actions available.
+
+## 🧊 0.2.94 — glass themes and section transitions
+
+- Added a short, consistent transition between the main desktop sections, including safe cleanup when a transition is interrupted.
+- Clarified the glass theme choices: Crystal Glass is cool blue with stronger blur; Frosted Teal is teal with softer blur. The opacity control now reaches its stated minimum.
+- Updated theme descriptions, swatches, translations, and regression coverage to match the rendered surfaces.
+
 ## 🧾 Earlier wiki patch notes
 
 ### 0.2.86
@@ -94,7 +112,7 @@ The release notes listed ChatGPT account access, Ollama, OpenAI API, and OmniRou
 
 [▶️ Watch the Modspire app tour](https://lvisxvi.github.io/modspire/) · [⬇️ Download the MP4](https://github.com/LvisXVI/modspire/releases/download/v0.2.88/Modspire-Promo-v0.2.88-Updated.mp4)
 
-## Current scope and limits
+## Current scope and limits at 0.2.94
 
 Modspire plans packs, searches catalog metadata, and organizes selections. It does not download every mod automatically, install Minecraft loaders, or prove that a project launches successfully in Minecraft. CurseForge requires the user’s own API key. AI availability, privacy, cost, model capabilities, and compatibility depend on the connected account, provider, and local runtime; not every local model or agent has been tested. See the [AI, privacy, and limits guide](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/ai-privacy.md), [getting started](https://github.com/LvisXVI/modspire/blob/main/docs/wiki/getting-started.md), and [community test disclaimer](https://github.com/LvisXVI/modspire/blob/main/PUBLIC-TEST-DISCLAIMER.md).
 

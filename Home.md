@@ -26,7 +26,7 @@ Modspire is a Windows desktop studio for planning Minecraft Java modpacks. Descr
 
 ## 🧠 AI options
 
-Available routes include ChatGPT account access, OpenAI or Anthropic API credentials, local Ollama/Bionic models, and compatible OmniRoute endpoints. Modspire performs catalog lookup itself, so the AI provider does not need a Modrinth tool. Model support and provider quotas vary.
+Available routes include ChatGPT account access, OpenAI or Anthropic API credentials, local Ollama/Bionic models, compatible OmniRoute endpoints, and local OpenCode servers. Modspire performs catalog lookup itself, so the AI provider does not need a Modrinth tool. Model support and provider quotas vary.
 
 ⚠️ The app has not been tested with every local model or cloud agent. Review recommendations and test the finished pack in Minecraft. Read the [community test disclaimer](https://github.com/LvisXVI/modspire/blob/main/PUBLIC-TEST-DISCLAIMER.md).
 
